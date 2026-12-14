@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# environments and caches
+.venv/
+.venv*/
+venv/
+__pycache__/
+.pytest_cache/
+
+# local data (rebuilt from your PDFs)
+chroma_db/
+uploads/
+evaluation_results.json
+
+# keep your own PDFs out of the repository unless you own the rights to publish them
+samples/*.pdf
