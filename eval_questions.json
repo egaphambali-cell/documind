@@ -1,0 +1,128 @@
+[
+  {
+    "id": "metrics_overview",
+    "type": "table",
+    "question": "Berapa nilai akurasi dan macro F1-score dari masing-masing algoritma Naïve Bayes, SVM, dan XGBoost berdasarkan hasil penelitian?",
+    "expected": [
+      "85,77",
+      "93,20",
+      "93,61",
+      "63,15",
+      "63,11",
+      "66,68"
+    ]
+  },
+  {
+    "id": "positive_class",
+    "type": "table",
+    "question": "What are the precision, recall and F1-score of the positive class for Naïve Bayes, SVM and XGBoost?",
+    "expected": [
+      "97,31",
+      "87,28",
+      "92,02",
+      "95,29",
+      "97,59",
+      "96,42",
+      "95,70",
+      "96,63"
+    ]
+  },
+  {
+    "id": "xgboost_f1",
+    "type": "fact",
+    "question": "Berapa F1-score kelas positif dari XGBoost?",
+    "expected": [
+      "96,63"
+    ]
+  },
+  {
+    "id": "dataset_size",
+    "type": "fact",
+    "question": "Berapa jumlah ulasan yang digunakan dalam penelitian ini?",
+    "expected": [
+      "2.423"
+    ]
+  },
+  {
+    "id": "split",
+    "type": "fact",
+    "question": "Bagaimana pembagian data latih dan data uji, dan berapa banyak data uji?",
+    "expected": [
+      "80:20",
+      "485"
+    ]
+  },
+  {
+    "id": "balancing",
+    "type": "fact",
+    "question": "Teknik apa yang digunakan untuk menyeimbangkan data latih?",
+    "expected": [
+      "SMOTE"
+    ]
+  },
+  {
+    "id": "tfidf",
+    "type": "fact",
+    "question": "How many TF-IDF features were used at most?",
+    "expected": [
+      "5.000"
+    ]
+  },
+  {
+    "id": "positive_share",
+    "type": "fact",
+    "question": "Berapa persen ulasan yang bersentimen positif berdasarkan teks dan berdasarkan rating?",
+    "expected": [
+      "94,02",
+      "88,53"
+    ]
+  },
+  {
+    "id": "negative_reviews",
+    "type": "fact",
+    "question": "Berapa jumlah ulasan negatif, dan berapa yang berada pada data uji?",
+    "expected": [
+      "145",
+      "29"
+    ]
+  },
+  {
+    "id": "english_share",
+    "type": "fact",
+    "question": "What percentage of the reviews were written in English?",
+    "expected": [
+      "95,8"
+    ]
+  },
+  {
+    "id": "method",
+    "type": "fact",
+    "question": "Metodologi penelitian dan kerangka pengembangan model apa yang digunakan?",
+    "expected": [
+      "Design Science Research",
+      "CRISP-DM"
+    ]
+  },
+  {
+    "id": "app_name",
+    "type": "fact",
+    "question": "Which fitness application is analysed in the study?",
+    "expected": [
+      "Lyfta"
+    ]
+  },
+  {
+    "id": "difference",
+    "type": "fact",
+    "question": "Berapa poin persentase accuracy XGBoost lebih tinggi daripada SVM?",
+    "expected": [
+      "0,41"
+    ]
+  },
+  {
+    "id": "not_in_document",
+    "type": "unanswerable",
+    "question": "Siapa CEO perusahaan yang mengembangkan aplikasi Lyfta?",
+    "expected": []
+  }
+]
